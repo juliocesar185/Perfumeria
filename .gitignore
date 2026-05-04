@@ -1,0 +1,15 @@
+# Archivos temporales y de sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs y errores
+error_log
+*.log
+
+# Entornos de desarrollo locales
+.env
+.env.local
+
+# Si en un futuro usas composer
+vendor/
